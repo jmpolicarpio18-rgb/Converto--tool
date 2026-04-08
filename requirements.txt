@@ -1,0 +1,7 @@
+# Requires Python 3.12.x
+# Keep this Python version for compatibility with the pinned package versions and EXE build.
+pdf2image==1.16.3
+pillow==10.1.0
+pypdfium2
+pypdf
+pywin32
